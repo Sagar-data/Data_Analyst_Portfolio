@@ -8,7 +8,6 @@
 - [Core Skills](#core-skills)
 - [Work Experience](#work-experience)
   - [Benda Infotech | HRIS Data Analyst](#benda-infotech--hris-data-analyst)
-  - [Sapphire Software Solutions Inc. | Data Analyst](#sapphire-software-solutions-inc--data-analyst)
   - [Central Michigan University | Learning System Support Assistant - Data Migration](#central-michigan-university--learning-system-support-assistant---data-migration)
   - [Ladder Consultancy Services Pvt. Ltd. | Business Data Analyst](#ladder-consultancy-services-pvt-ltd--business-data-analyst)
 - [Education](#education)
