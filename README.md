@@ -1,104 +1,149 @@
-# Sagar Anand Yoganandan
-**Location:** Lansing, MI  
-**Email:** sagaranandy.private@gmail.com  
-**LinkedIn:** [Sagar Anand Yoganandan](https://www.linkedin.com/in/sagaranandyoganandan/)  
 
-## Table of Contents
+# Sagar Anand Yoganandan
+### Business Performance Analyst | Data Analyst | Business Intelligence | Application Development
+
+📍 Maryland, USA  
+📧 [sagaranand1164@gmail.com](mailto:sagaranand1164@gmail.com)  
+🔗 [LinkedIn](https://www.linkedin.com/in/sagarandanyoganandan/)
+
+---
+
+## 📌 Table of Contents
 - [Executive Summary](#executive-summary)
 - [Core Skills](#core-skills)
 - [Work Experience](#work-experience)
-  - [Benda Infotech | HRIS Data Analyst](#benda-infotech--hris-data-analyst)
-  - [Central Michigan University | Learning System Support Assistant - Data Migration](#central-michigan-university--learning-system-support-assistant---data-migration)
-  - [Ladder Consultancy Services Pvt. Ltd. | Business Data Analyst](#ladder-consultancy-services-pvt-ltd--business-data-analyst)
 - [Education](#education)
 - [Certifications](#certifications)
 - [Projects](#projects)
-  - [ERPsim Manufacturing Company Project](#erpsim-manufacturing-company-project)
-  - [Systems Analysis and Design Project](#systems-analysis-and-design-project)
-  - [Vehicle Auction and Sales System](#vehicle-auction-and-sales-system)
-- [Internships](#internships)
-- [Volunteer Experience](#volunteer-experience)
+- [Areas of Interest](#areas-of-interest)
+- [Connect With Me](#connect-with-me)
+
+---
 
 ## Executive Summary
-Experienced Data Analyst skilled in data analytics, business process optimization, and creating interactive visualizations with Power BI and Tableau. Proven track record in data acquisition, integration, and delivering actionable insights for strategic decision-making. Ready to drive data-driven business improvements.
 
-## Core Skills
-- **Data Analysis & Visualization:** Power BI, Tableau, MS Excel, JMP  
-- **Programming & Scripting:** Python, SQL, Tkinter  
-- **Business Process Optimization:** Lean Six Sigma, ERP (SAP), HRIS, Workflow Automation  
-- **Marketing Automation Tools:** HubSpot, Mailchimp  
-- **Learning Management Systems:** Blackboard, Blackboard Ultra  
-- **Project Management & Documentation:** Requirements Gathering, KPI Reporting, Data Validation, Process Improvement  
+Experienced Data Analyst specializing in business intelligence, data analytics, business process optimization, and application development. Skilled in designing interactive dashboards, developing KPI reporting solutions, streamlining business workflows, and transforming complex data into actionable insights.
 
-## Work Experience
-### Benda Infotech | HRIS Data Analyst  
-*Jul 2024 – Present*  
-- Analyzed and optimized HRIS systems using SQL to streamline recruitment processes, track applicants, and maintain candidate databases.  
-- Enhanced HR workflows, leveraging HubSpot and Mailchimp to boost candidate engagement and improve communication in recruitment processes.  
-- Collaborated with the IT team to troubleshoot and improve the user experience of HRIS software, ensuring smooth operations for profile management, payroll, training, and recruitment.   
+Currently working as a **Business Performance Analyst at the Washington Metropolitan Area Transit Authority (WMATA)**, supporting Reliability Engineering and Asset Management through data-driven decision-making, workflow automation, business process improvements, and application development.
 
-### Central Michigan University | Learning System Support Assistant - Data Migration  
-*Oct 2023 – May 2024*  
-- Led the migration of data from Blackboard to Blackboard Ultra, ensuring a seamless transition and consistent reporting structures.  
-- Implemented data cleansing procedures using MS Excel, which improved data quality by 80%, leading to more accurate reporting and better decision-making.  
-- Provided data analysis and maintained reporting systems to support decision-making processes.  
+Passionate about leveraging data analytics, emerging technologies, and AI-powered solutions to improve operational efficiency and deliver sustainable business value.
 
-### Ladder Consultancy Services Pvt. Ltd. | Business Data Analyst  
-*Jun 2019 – Jul 2022*  
-- Designed and maintained Tableau dashboards to track marketing performance and KPIs, leading to improved decision-making and strategy adjustments.  
-- Analyzed social media engagement data, providing insights that reached over 60,000 potential customers.  
-- Managed large databases (100,000+ profiles) using SQL for data extraction and analysis.  
-- Utilized HubSpot and Mailchimp to manage marketing campaigns, resulting in improved customer engagement and increased campaign effectiveness.  
+---
 
-## Education
-- **Central Michigan University**  
-  Master of Science, Information Systems - Business Data Analytics (GPA: 3.70)  
-  *Aug 2022 – May 2024* | Mount Pleasant, MI  
-- **GEMS B School**  
-  Bachelor of Business Administration (GPA: 3.82)  
-  *Jun 2016 – Jul 2019* | Bengaluru, Karnataka, India  
+## 🛠️ Core Skills
 
-## Certifications
-- **Lean Six Sigma Green Belt:** Central Michigan University – *12/13/2023*  
-- **12th Annual ERPsim Invitational Competition:** Central Michigan University – *03/19/2024*  
-- **ERPsim Leap Year Challenge 2024:** ERPsim Lab - HEC Montreal – *03/01/2024*  
+- **Data Analysis & Visualization:** Power BI, Tableau, MS Excel, JMP
+- **Programming & Scripting:** Python, SQL, R Script, Tkinter, Visual Studio Code
+- **Business Intelligence & Process Optimization:** KPI Reporting, Business Analytics, Lean Six Sigma, Process Improvement
+- **Enterprise Systems:** ERP, SAP, HRIS, Jira
+- **Business Automation & CRM:** Power Automate, HubSpot, Mailchimp, SharePoint
+- **Application Development:** Power Apps, Microsoft Dataverse, Copilot Studio
+- **Learning Management Systems:** Blackboard, Blackboard Ultra, Engageinda
+- **Project Management:** Requirements Gathering, Process Mapping, Workflow Documentation, Data Validation, Stakeholder Engagement
 
-## Projects
-### ERPsim Manufacturing Company Project  
-*Dec 2022 – Mar 2024*  
-- Managed procurement, production, and sales using SAP ERP, validated data in MS Excel for strategic decisions, and secured 2nd place in the 2024 ERPsim competition.  
+---
 
-### Systems Analysis and Design Project  
-*Aug 2023 – Dec 2023*  
-- Designed system proposals, DFDs, and ERDs in Lucidchart, and developed database forms in MS Excel for implementation.  
+## 💼 Work Experience
 
-### Vehicle Auction and Sales System  
-*Jan 2024 – May 2024*  
-- Developed a Python-based auction and sales system using Tkinter and managed the database with MySQL to ensure smooth operations and performance.
+### Washington Metropolitan Area Transit Authority (WMATA)
+**Business Performance Analyst – Reliability Engineering and Asset Management**  
+*July 2025 – Present | Washington, DC*
 
-## Internships
-### Business Development Executive  
-**Tranzform Pvt. Ltd** | *Feb 2019 – May 2019*  
-- Conducted market research to identify potential clients and business opportunities, contributing to revenue growth strategies.  
-- Assisted in the development of client engagement initiatives, enhancing relationship management and customer retention.  
-- Planned budgets and finance reports to clients, ensuring transparency in financial transactions and aligning expenditures with business objectives.  
+- Designed interactive business intelligence dashboards and KPI reporting solutions to monitor performance, identify trends, and deliver actionable insights for data-driven decision-making.
+- Streamlined business workflows and reporting processes, improving operational efficiency, data consistency, synchronization, and process reliability.
+- Supported application development and built an AI-powered application prototype to demonstrate workflow automation, scalability, flexibility, and long-term maintainability.
+- Applied project management and business analysis practices, including requirements gathering, process mapping, workflow documentation, and stakeholder engagement.
 
-### Event Management  
-**DNA Entertainment Networks Pvt. Ltd** | *Jun 2017 – Jul 2017*  
-**The Absolute Journey** | *Jun 2018 – Jul 2018*  
-- Assisted in planning and executing large-scale events, coordinating with multiple stakeholders to ensure smooth operations.  
-- Managed vendor communication and logistics, ensuring timely delivery of services and resources for successful event execution.  
+### Benda Infotech
+**HRIS Data Analyst**  
+*July 2024 – June 2025 | Chicago, IL*
 
-### Sales Executive  
-**Titan Company Limited** | *Apr 2017 – May 2017*  
-**Tanishq** | *May 2018 – Jun 2018*  
-- Provided personalized sales assistance, improving customer experience and increasing sales conversion rates.  
-- Developed an understanding of luxury retail sales and customer behavior, enhancing brand positioning and loyalty.  
-- Monitored inventory data to ensure accurate stock levels and timely sales reports, preventing stockouts and optimizing product availability.
+- Analyzed and optimized HRIS systems using SQL to streamline recruitment processes, track applicants, and maintain candidate databases.
+- Enhanced HR workflows using HubSpot and Mailchimp to improve candidate engagement and recruitment communication.
+- Collaborated with IT teams to troubleshoot and improve HRIS software supporting profile management, payroll, training, and recruitment.
 
-## Volunteer Experience
-### President  
-**Rotaract Club of GEMS B SCHOOL** | *Aug 2018 – Jun 2019*  
+### Central Michigan University
+**Learning System Support Assistant – Data Migration**  
+*October 2023 – May 2024 | Mount Pleasant, MI*
 
-### Secretary  
-**Rotaract Club of GEMS B SCHOOL** | *Aug 2017 – Jun 2018*
+- Led the migration of data from Blackboard to Blackboard Ultra, ensuring a seamless transition and consistent reporting structures.
+- Implemented data cleansing procedures using MS Excel, improving data quality by 80%.
+- Provided data analysis and maintained reporting systems to support institutional decision-making.
+
+### Ladder Consultancy Services Pvt. Ltd.
+**Business Data Analyst**  
+*June 2019 – July 2022*
+
+- Designed and maintained Tableau dashboards to track marketing performance and KPIs, supporting strategic decision-making.
+- Analyzed social media engagement data, generating insights that reached over 60,000 potential customers.
+- Managed databases containing 100,000+ profiles using SQL for data extraction and analysis.
+- Utilized HubSpot and Mailchimp to manage marketing campaigns and improve customer engagement.
+
+---
+
+## 🎓 Education
+
+### Central Michigan University
+**Master of Science – Information Systems, Business Data Analytics**  
+GPA: 3.70/4.00  
+*August 2022 – May 2024 | Mount Pleasant, Michigan*
+
+### GEMS B School
+**Bachelor of Business Administration**  
+GPA: 3.82/4.00  
+*June 2016 – July 2019 | India*
+
+---
+
+## 🏆 Certifications & Achievements
+
+- **Lean Six Sigma Green Belt** – Central Michigan University | December 2023
+- **12th Annual ERPsim Invitational Competition** – SAP Next-Gen University Alliance | March 2024
+- **ERPsim Leap Year Challenge 2024** – ERPsim Lab, HEC Montreal | March 2024
+- **2nd Place** – 2024 ERPsim Manufacturing Company Competition
+
+---
+
+## 🚀 Projects
+
+### ERPsim Manufacturing Company Project
+*December 2022 – March 2024*
+
+- Managed procurement, production, and sales operations using SAP ERP.
+- Validated business data to support strategic decision-making.
+- Secured 2nd place in the 2024 ERPsim competition.
+
+### Systems Analysis and Design Project
+*August 2023 – December 2023*
+
+- Designed system proposals, Data Flow Diagrams (DFDs), and Entity Relationship Diagrams (ERDs) using Lucidchart.
+- Developed database forms in MS Excel to support system implementation.
+
+### Vehicle Auction and Sales System
+*January 2024 – May 2024*
+
+- Developed a Python-based vehicle auction and sales application.
+- Built the graphical user interface using Tkinter.
+- Integrated MySQL for database management.
+- Used Visual Studio for application development and testing.
+
+---
+
+## 📊 Areas of Interest
+
+- Business Intelligence & Data Analytics
+- Data Visualization & Dashboard Development
+- AI-Powered Business Applications
+- Business Process Automation
+- Enterprise Resource Planning (ERP)
+- Database Management & SQL Analytics
+- Operational Performance & KPI Optimization
+
+---
+
+## 🤝 Connect With Me
+
+I'm always interested in connecting with professionals, collaborating on innovative projects, and exploring opportunities in business intelligence, data analytics, application development, and technology-driven business transformation.
+
+📧 **Email:** [sagaranand1164@gmail.com](mailto:sagaranand1164@gmail.com)  
+🔗 **LinkedIn:** [Sagar Anand Yoganandan](https://www.linkedin.com/in/sagarandanyoganandan/)
